@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediMama - Smart Mothercare System</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Navbar -->
+    <header class="bg-rose-600 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-lucide="heart-pulse" class="w-8 h-8 text-rose-200"></i>
+                <span class="text-2xl font-bold tracking-tight">MediMama</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="#prototype" class="hover:text-rose-200 transition">Dashboard</a>
+                <a href="#problem" class="hover:text-rose-200 transition">Problem Statement</a>
+                <a href="#architecture" class="hover:text-rose-200 transition">OOP & Logic</a>
+                <a href="#reflection" class="hover:text-rose-200 transition">Scrapbook</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- Emergency & Dashboard Section -->
+        <section id="prototype">
+            <div class="border-b border-slate-200 pb-4 mb-6 flex justify-between items-end flex-wrap gap-4">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full border border-rose-200">Session 1 Interactive Prototype</span>
+                    <h1 class="text-3xl font-extrabold text-slate-900 mt-2">Mothercare & Vaccination Tracking</h1>
+                </div>
+                <button id="sosBtn" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2.5 px-5 rounded-lg shadow-lg flex items-center space-x-2 animate-pulse">
+                    <i data-lucide="siren" class="w-5 h-5"></i>
+                    <span>EMERGENCY SOS</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Patient Info -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="w-14 h-14 bg-rose-100 text-rose-600 rounded-full flex items-center justify-center font-bold text-xl">EM</div>
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-900">Emily Martin</h3>
+                                <p class="text-sm text-slate-500">Trimester 3 (28th Week)</p>
+                            </div>
+                        </div>
+                        <div class="space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-3">
+                            <p class="flex justify-between"><span>Blood Group:</span> <strong class="text-slate-800">O Positive</strong></p>
+                            <p class="flex justify-between"><span>Due Date:</span> <strong class="text-slate-800">Oct 14, 2026</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Min-Heap Vaccine Schedule Output -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm lg:col-span-2">
+                    <h2 class="font-bold text-lg text-slate-900 mb-4 flex items-center space-x-2">
+                        <i data-lucide="syringe" class="w-5 h-5 text-rose-600"></i>
+                        <span>Vaccination Queue (Priority Queue / Min-Heap)</span>
+                    </h2>
+                    <div id="vaccineQueue" class="space-y-3">
+                        <!-- Rendered via script.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Statement Section -->
+        <section id="problem" class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-900 mb-2">Problem Statement</h2>
+            <p class="text-slate-600">
+                Pregnant mothers and newborns lack systematic tracking for critical vaccines and immediate emergency interventions during unexpected health complications.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- JS Source -->
+    <script src="script.js"></script>
+</body>
+</html>
